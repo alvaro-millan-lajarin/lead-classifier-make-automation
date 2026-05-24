@@ -22,15 +22,11 @@ Todo en menos de 15 minutos desde que el lead envía el formulario.
 [Google Forms] ──► [OpenAI GPT] ──► [JSON Parser] ──► [Google Sheets]
   Watch Responses   Generate completion   Parse JSON      Add a Row
 ```
+![img.png](img.png)
 
 ### Resultado en Google Sheets
 
-| Fecha | Nombre | Email | Mensaje | Clasificación | Puntuación | Motivo |
-|-------|--------|-------|---------|---------------|------------|--------|
-| 2026-05-24 | Álvaro | alvaro@gmail.com | Quiero info... | CALIENTE | 9 | Muy interesado, pide precio |
-| 2026-05-24 | Ana | ana@gmail.com | Solo curiosidad | FRÍO | 2 | Sin intención de compra clara |
-
----
+![img_2.png](img_2.png)
 
 ## Stack
 
