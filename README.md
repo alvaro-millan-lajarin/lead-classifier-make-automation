@@ -30,6 +30,7 @@ Todo en menos de 15 minutos desde que el lead envía el formulario.
 
 ## Stack
 
+
 | Herramienta | Uso |
 |---|---|
 | [Make.com](https://make.com) | Automatización del flujo |
